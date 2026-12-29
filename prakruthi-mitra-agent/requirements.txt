@@ -1,0 +1,10 @@
+sarvamai
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+requests
+apscheduler
+gradio
+python-dotenv
